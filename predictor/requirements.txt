@@ -1,0 +1,4 @@
+Flask==2.2.5
+numpy
+joblib
+tf-nightly   # or tensorflow==<compatible_version>
